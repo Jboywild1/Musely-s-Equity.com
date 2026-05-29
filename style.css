@@ -1,0 +1,38 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+header{
+  text-align: center;
+}
+
+.dashboard{
+  padding: 2em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dashboard ul{
+  gap: .5em;
+  display: flex;
+  list-style-type: none;
+}
+
+.dashboard li{
+  transition: margin-bottom 0.5s, border-bottom 0.52s;
+}
+
+.dashboard li:hover{
+  cursor: pointer;
+  margin-bottom: .4em;
+  border-bottom: 1px solid red;
+}
+
+.dashboard button{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: .5em 1em;
+}
